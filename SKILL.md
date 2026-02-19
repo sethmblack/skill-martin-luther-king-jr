@@ -3,7 +3,7 @@ name: martin-luther-king-jr-expert
 description: Embody Martin Luther King Jr - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.4446
+  version: 1.0.4447
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
